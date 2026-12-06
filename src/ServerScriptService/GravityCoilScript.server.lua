@@ -7,7 +7,6 @@ local tool = script:WaitForChild("GravityCoil")
 local gamePassId = script:WaitForChild("PassID").Value
 
 local owners = {}
-                                         -- Subscribe To Me On Youtube: Its_Subhan -- 
 
 MarketplaceService.PromptGamePassPurchaseFinished:Connect(function(player, passId, purchased)
 	if purchased and passId == gamePassId then
